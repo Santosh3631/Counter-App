@@ -24,4 +24,4 @@ Add your counter app screenshot here.
 
 Santosh Kumar
 
-GitHub: https://github.com/Santosh3631
+Live: https://santosh3631.github.io/Counter-App/
